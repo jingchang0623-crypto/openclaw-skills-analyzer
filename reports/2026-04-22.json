@@ -1,0 +1,352 @@
+{
+  "total": 30,
+  "categories": {
+    "web-search": {
+      "label": "🔍 Web Search & Fetch",
+      "count": 5,
+      "skills": [
+        "web-search",
+        "web-fetch",
+        "monitor-uptime",
+        "bookmark-saver",
+        "rag-pipeline"
+      ],
+      "avgQuality": 61
+    },
+    "other": {
+      "label": "📦 Other",
+      "count": 1,
+      "skills": [
+        "github-ops"
+      ],
+      "avgQuality": 60
+    },
+    "messaging": {
+      "label": "💬 Messaging & Communication",
+      "count": 2,
+      "skills": [
+        "slack-messenger",
+        "discord-bot"
+      ],
+      "avgQuality": 52.5
+    },
+    "database": {
+      "label": "🗄️ Database",
+      "count": 1,
+      "skills": [
+        "sql-query"
+      ],
+      "avgQuality": 65
+    },
+    "file-ops": {
+      "label": "📁 File Operations",
+      "count": 3,
+      "skills": [
+        "pdf-generator",
+        "csv-analyzer",
+        "doc-generator"
+      ],
+      "avgQuality": 51.666666666666664
+    },
+    "devops": {
+      "label": "🚀 DevOps & Deployment",
+      "count": 2,
+      "skills": [
+        "docker-deploy",
+        "aws-deploy"
+      ],
+      "avgQuality": 50
+    },
+    "code-gen": {
+      "label": "💻 Code Generation",
+      "count": 7,
+      "skills": [
+        "image-gen",
+        "email-sender",
+        "code-review",
+        "security-scanner",
+        "creative-art",
+        "leetcode-solver",
+        "invoice-gen"
+      ],
+      "avgQuality": 53.57142857142857
+    },
+    "ai-ml": {
+      "label": "🤖 AI & Machine Learning",
+      "count": 1,
+      "skills": [
+        "translate"
+      ],
+      "avgQuality": 50
+    },
+    "finance": {
+      "label": "💰 Finance",
+      "count": 1,
+      "skills": [
+        "stock-tracker"
+      ],
+      "avgQuality": 50
+    },
+    "social-media": {
+      "label": "📱 Social Media",
+      "count": 1,
+      "skills": [
+        "twitter-post"
+      ],
+      "avgQuality": 50
+    },
+    "testing": {
+      "label": "🧪 Testing",
+      "count": 1,
+      "skills": [
+        "test-runner"
+      ],
+      "avgQuality": 50
+    },
+    "calendar": {
+      "label": "📅 Calendar & Scheduling",
+      "count": 1,
+      "skills": [
+        "calendar-sync"
+      ],
+      "avgQuality": 50
+    },
+    "productivity": {
+      "label": "⚡ Productivity",
+      "count": 1,
+      "skills": [
+        "auto-cron"
+      ],
+      "avgQuality": 50
+    },
+    "crm": {
+      "label": "🤝 CRM & Sales",
+      "count": 1,
+      "skills": [
+        "crm-sync"
+      ],
+      "avgQuality": 50
+    },
+    "education": {
+      "label": "📚 Education",
+      "count": 1,
+      "skills": [
+        "quiz-maker"
+      ],
+      "avgQuality": 50
+    },
+    "api-integration": {
+      "label": "🔌 API Integration",
+      "count": 1,
+      "skills": [
+        "mcp-server"
+      ],
+      "avgQuality": 50
+    }
+  },
+  "insights": {
+    "topCategories": [
+      {
+        "key": "code-gen",
+        "label": "💻 Code Generation",
+        "count": 7,
+        "skills": [
+          "image-gen",
+          "email-sender",
+          "code-review",
+          "security-scanner",
+          "creative-art",
+          "leetcode-solver",
+          "invoice-gen"
+        ],
+        "avgQuality": 53.57142857142857,
+        "percentage": "23.3%"
+      },
+      {
+        "key": "web-search",
+        "label": "🔍 Web Search & Fetch",
+        "count": 5,
+        "skills": [
+          "web-search",
+          "web-fetch",
+          "monitor-uptime",
+          "bookmark-saver",
+          "rag-pipeline"
+        ],
+        "avgQuality": 61,
+        "percentage": "16.7%"
+      },
+      {
+        "key": "file-ops",
+        "label": "📁 File Operations",
+        "count": 3,
+        "skills": [
+          "pdf-generator",
+          "csv-analyzer",
+          "doc-generator"
+        ],
+        "avgQuality": 51.666666666666664,
+        "percentage": "10.0%"
+      },
+      {
+        "key": "messaging",
+        "label": "💬 Messaging & Communication",
+        "count": 2,
+        "skills": [
+          "slack-messenger",
+          "discord-bot"
+        ],
+        "avgQuality": 52.5,
+        "percentage": "6.7%"
+      },
+      {
+        "key": "devops",
+        "label": "🚀 DevOps & Deployment",
+        "count": 2,
+        "skills": [
+          "docker-deploy",
+          "aws-deploy"
+        ],
+        "avgQuality": 50,
+        "percentage": "6.7%"
+      }
+    ],
+    "underservedCategories": [
+      {
+        "key": "other",
+        "label": "📦 Other",
+        "count": 1,
+        "skills": [
+          "github-ops"
+        ],
+        "avgQuality": 60
+      },
+      {
+        "key": "database",
+        "label": "🗄️ Database",
+        "count": 1,
+        "skills": [
+          "sql-query"
+        ],
+        "avgQuality": 65
+      },
+      {
+        "key": "ai-ml",
+        "label": "🤖 AI & Machine Learning",
+        "count": 1,
+        "skills": [
+          "translate"
+        ],
+        "avgQuality": 50
+      },
+      {
+        "key": "finance",
+        "label": "💰 Finance",
+        "count": 1,
+        "skills": [
+          "stock-tracker"
+        ],
+        "avgQuality": 50
+      },
+      {
+        "key": "social-media",
+        "label": "📱 Social Media",
+        "count": 1,
+        "skills": [
+          "twitter-post"
+        ],
+        "avgQuality": 50
+      },
+      {
+        "key": "testing",
+        "label": "🧪 Testing",
+        "count": 1,
+        "skills": [
+          "test-runner"
+        ],
+        "avgQuality": 50
+      },
+      {
+        "key": "calendar",
+        "label": "📅 Calendar & Scheduling",
+        "count": 1,
+        "skills": [
+          "calendar-sync"
+        ],
+        "avgQuality": 50
+      },
+      {
+        "key": "productivity",
+        "label": "⚡ Productivity",
+        "count": 1,
+        "skills": [
+          "auto-cron"
+        ],
+        "avgQuality": 50
+      },
+      {
+        "key": "crm",
+        "label": "🤝 CRM & Sales",
+        "count": 1,
+        "skills": [
+          "crm-sync"
+        ],
+        "avgQuality": 50
+      },
+      {
+        "key": "education",
+        "label": "📚 Education",
+        "count": 1,
+        "skills": [
+          "quiz-maker"
+        ],
+        "avgQuality": 50
+      },
+      {
+        "key": "api-integration",
+        "label": "🔌 API Integration",
+        "count": 1,
+        "skills": [
+          "mcp-server"
+        ],
+        "avgQuality": 50
+      }
+    ],
+    "highestQuality": [
+      {
+        "key": "database",
+        "label": "🗄️ Database",
+        "count": 1,
+        "skills": [
+          "sql-query"
+        ],
+        "avgQuality": 65
+      },
+      {
+        "key": "web-search",
+        "label": "🔍 Web Search & Fetch",
+        "count": 5,
+        "skills": [
+          "web-search",
+          "web-fetch",
+          "monitor-uptime",
+          "bookmark-saver",
+          "rag-pipeline"
+        ],
+        "avgQuality": 61
+      },
+      {
+        "key": "other",
+        "label": "📦 Other",
+        "count": 1,
+        "skills": [
+          "github-ops"
+        ],
+        "avgQuality": 60
+      }
+    ],
+    "distributionGini": "0.375",
+    "diversityIndex": 16
+  },
+  "timestamp": "2026-04-22T22:03:19.238Z"
+}

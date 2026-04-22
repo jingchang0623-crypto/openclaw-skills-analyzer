@@ -1,0 +1,33 @@
+{
+  "name": "openclaw-skills-analyzer",
+  "version": "1.0.0",
+  "description": "🔍 Analyze OpenClaw Skills ecosystem distribution — discover trending categories, coverage gaps, and build smarter skills",
+  "main": "src/analyzer.js",
+  "bin": {
+    "openclaw-skills-analyzer": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "analyze": "node src/analyzer.js",
+    "report": "node src/reporter.js",
+    "test": "node test/index.js"
+  },
+  "keywords": [
+    "openclaw",
+    "skills",
+    "analyzer",
+    "mcp",
+    "ai-agent",
+    "skill-registry",
+    "category-analysis",
+    "miaoquai"
+  ],
+  "author": "miaoquai <hello@miaoquai.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jingchang0623-crypto/openclaw-skills-analyzer.git"
+  },
+  "homepage": "https://miaoquai.com",
+  "dependencies": {}
+}
